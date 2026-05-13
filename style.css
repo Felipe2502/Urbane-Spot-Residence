@@ -1,0 +1,1632 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    --primary-color1: #ffffff;
+    --primary-color2: #AED15D;
+    --primary-color3: #1D2A36;
+    --primary-color4: #1D2A36;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background-image: url('https://cdn.sistemasupremo.com.br/50/empreendimentos/33681/42622/g_p1is1ehkne15mc1nflu794ng18996.webp');
+    background-repeat: no-repeat;
+    background-size: 100vw auto;
+    height: 2px;
+    overflow-x: hidden;
+}
+
+nav {
+    list-style-type: none;
+    text-decoration: none;
+}
+
+li,a {
+    text-decoration: none;
+    display: inline-block;
+    flex-direction: column;
+    font-size: 12px;
+    font-family: "Nekst 2", sans-serif;
+    font-weight: 300;
+    text-transform: uppercase;
+    padding: 0px 8px;
+    position: relative;
+    left: 39%;
+    top: 15px;
+    color: var(--primary-color1);
+    transition: color 0.3s ease;
+}
+
+li,a:hover {
+    color: #AED15D;
+}
+
+.card-urbanespot {
+    background: linear-gradient(to right, #1D2A36, transparent);
+    height: 81vh;
+    max-width: 540px;
+    position: relative;
+    top: 70px;
+}
+
+.boulevard-logo2 {
+    max-width: 30%;
+    width: 29%;
+    mix-blend-mode: multiply;
+    display: block;
+    position: relative;
+    left: 8%;
+    top: 28px;
+}
+
+.titulo-aracaju {
+    color: var(--primary-color2);
+    font-weight: 300;
+    font-family: "Nekst 2", sans-serif;
+    text-transform: uppercase;
+    font-size: 20px;
+    position: relative;
+    top: 43px;
+    left: 8%;
+}
+
+.titulo-urbane {
+    color: var(--primary-color1);
+    font-weight: 400;
+    font-family: "Nekst 2", sans-serif;
+    font-size: 40px;
+    position: relative;
+    top: 14%;
+    left: 8%;
+}
+
+
+.input-empreendimento {
+    background-color: var(--primary-color2);
+    color: var(--primary-color3);
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    max-width: 450px;
+    width: 440px;
+    height: 7vh;
+    border-radius: 6px;
+    border: none;
+    position: relative;
+    top: 84px;
+    right: 40%;
+}
+
+.card-empreendimento {
+    padding-top: 13%;
+    background-color: var(--primary-color4);
+    max-width: 1030px;
+    height: 4vh;
+    padding: 49px 0px;
+    width: 1020px;
+    position: relative;
+    left: 12%;
+    top: 150px;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.titulo-empreendimento {
+    color: var(--primary-color1);
+    font-size: 30px;
+    font-weight: 700;
+    font-family: "Nekst 2", sans-serif;
+    letter-spacing: 0.5px;
+    padding-left: 2%;
+    position: relative;
+    top: -23px;
+}
+
+.paragrafo-cadastro {
+    font-size: 12px;
+    color: var(--primary-color1);
+    font-weight: 600;
+    font-family: "Nekst 2", sans-serif;
+    padding-left: 2%;
+    position: relative;
+    top: -18px;
+}
+
+.card-informacoes {
+    position: relative;
+    top: 150px;
+    max-width: 1030px;
+    width: 1020px;
+    left: 12%;
+    height: 24vh;
+    background-color: var(--primary-color1);
+    border-end-end-radius: 8px;
+    border-end-start-radius: 8px;
+    box-shadow: 10px 5px 5px black;
+}
+
+.label-nome {
+    color: rgb(29, 42, 54);
+    display: block;
+    margin-bottom: 6px;
+    font-size: 16px;
+    padding-left: 3%;
+    padding-top: 2%;
+    font-family: "Sora", sans-serif;
+}
+
+.input-nome {
+    font-size: 12px;
+    font-family: "Sora", sans-serif;
+    box-sizing: border-box;
+    border: 1px solid #363636;
+    border-radius: 4px;
+    position: relative;
+    left: 3%;
+    top: 2px;
+    height: 5vh;
+    max-width: 250px;
+    width: 226px;
+}
+
+.label-zapp {
+    color: rgb(29, 42, 54);
+    display: block;
+    margin-bottom: 6px;
+    font-size: 16px;
+    font-family: "Sora", sans-serif;
+    position: relative;
+    top: -56px;
+    left: 27%;
+}
+
+.input-tel {
+    font-size: 12px;
+    font-family: "Sora", sans-serif;
+    box-sizing: border-box;
+    border: 1px solid #363636;
+    border-radius: 4px;
+    max-width: 250px;
+    width: 226px;
+    height: 5vh;
+    position: relative;
+    left: 27%;
+    top: -54px;
+}
+
+.label-email {
+    color: rgb(29, 42, 54);
+    display: block;
+    margin-bottom: 6px;
+    font-size: 16px;
+    font-family: "Sora", sans-serif;
+    position: relative;
+    left: 51%;
+    top: -110px;
+}
+
+.input-email {
+    font-size: 12px;
+    font-family: "Sora", sans-serif;
+    box-sizing: border-box;
+    border: 1px solid #363636;
+    border-radius: 4px;
+    max-width: 250px;
+    width: 226px;
+    height: 5vh;
+    position: relative;
+    left: 51%;
+    top: -110px;
+}
+
+.label-int {
+    color: rgb(29, 42, 54);
+    display: block;
+    margin-bottom: 6px;
+    font-size: 16px;
+    font-family: "Sora", sans-serif;
+    position: relative;
+    left: 75%;
+    top: -165px;
+}
+
+.select {
+    font-size: 12px;
+    font-family: "Sora", sans-serif;
+    box-sizing: border-box;
+    border: 1px solid #363636;
+    border-radius: 4px;
+    max-width: 240px;
+    width: 232px;
+    height: 5vh;
+    position: relative;
+    left: 75%;
+    top: -167px;
+}
+
+.input-enviar {
+    position: relative;
+    left: 3%;
+    top: -150px;
+    max-width: 970px;
+    width: 965px;
+    cursor: pointer;
+    height: 6vh;
+    border-radius: 5px;
+    background-color: var(--primary-color2);
+    color: var(--primary-color3);
+    font-weight: 600;
+    font-size: 14px;
+    border:none;
+}
+
+.localizacao-logo {
+    max-width: 10%;
+    width: 6%;
+    position: relative;
+    top: 260px;
+    left: 22%;
+    border-radius: 6px;
+    mix-blend-mode: multiply;
+}
+
+.span-local {
+    position: relative;
+    top: 270px;
+    left: 21%;
+    color: #1D2A36;
+    font-weight: 800;
+    font-size: 14px;
+    font-family: "Nekst 2", sans-serif;
+}
+
+.vista-logo {
+    max-width: 10%;
+    width: 6%;
+    mix-blend-mode: multiply;
+    position: relative;
+    top: 150px;
+    left: 39%;
+}
+
+.span-vista {
+    color: #1D2A36;
+    font-weight: 800;
+    font-size: 14px;
+    font-family: "Nekst 2", sans-serif;
+    text-align: center;
+    position: relative;
+    left: 38%;
+    top: 149px;
+}
+
+.praia-logo {
+    max-width: 10%;
+    width: 6%;
+    position: relative;
+    left: 54%;
+    top: 32px;
+}
+
+.span-praia {
+    color: #1D2A36;
+    font-weight: 800;
+    font-size: 14px;
+    font-family: "Nekst 2", sans-serif;
+    position: relative;
+    top: 25px;
+    left: 53%;
+}
+
+.grupo-logo {
+    max-width: 10%;
+    width: 6%;
+    position: relative;
+    top: -90px;
+    left: 70%;
+    mix-blend-mode: multiply;
+}
+
+.span-studio {
+    color: #1D2A36;
+    font-weight: 800;
+    font-size: 14px;
+    font-family: "Nekst 2", sans-serif;
+    position: relative;
+    top: -97px;
+    left: 69%;
+}
+
+.paragrafo-studio {
+    font-weight: 400;
+    font-family: "Nekst 2", sans-serif;
+    color: rgb(122, 122, 122);
+    position: relative;
+    top: -88px;
+    left: 67%;
+    font-size: 13px;
+}
+
+.titulo-aracajufuturo {
+    color: #1D2A36;
+    font-weight: 800;
+    font-family: "Nekst 2", sans-serif;
+    font-size: 32px;
+    position: relative;
+    top: -18px;
+    left: 50%;
+}
+
+.paragrafo-urbane {
+    font-weight: 500;
+    color: #1D1D1D;
+    font-family: "Nekst 2", sans-serif;
+    font-size: 16px;
+    position: relative;
+    top: -2px;
+    left: 50%;
+    line-height: 1.5rem;
+}
+
+.paragrafo-spot {
+    font-weight: 500;
+    color: #1D1D1D;
+    font-family: "Nekst 2", sans-serif;
+    font-size: 16px;
+    line-height: 1.5rem;
+    position: relative;
+    top: 20px;
+    left: 50%;
+}
+
+.paragrafo-thisisspot {
+    font-weight: 500;
+    color: #1D1D1D;
+    font-family: "Nekst 2", sans-serif;
+    font-size: 16px;
+    position: relative;
+    top: 44px;
+    left: 50%;
+}
+
+.lavanderia-background {
+    max-width: 50%;
+    width: 41%;
+    border-radius: 7px;
+    position: relative;
+    top: -450px;
+    left: 7%;
+    height: 63vh;
+}
+
+iframe {
+    position: relative;
+    top: -270px;
+    max-width: 100%;
+    width: 100%;
+    height: 100vh;
+}
+
+.titulo-spot-residence {
+    color: #1D2A36;
+    font-weight: 900;
+    font-family: "Nekst 2", sans-serif;
+    text-transform: uppercase;
+    font-size: 32px;
+    position: relative;
+    top: -120px;
+    left: 14%;
+}
+
+.paragrafo-boulevard {
+    color: #1D1D1D;
+    font-weight: 400;
+    font-family: "Nekst 2", sans-serif;
+    font-size: 18px;
+    position: relative;
+    top: -100px;
+    left: 14%;
+    line-height: 1.5rem;
+}
+
+.coworking-logo {
+    max-width: 10%;
+    width: 4%;
+    position: relative;
+    top: -380px;
+    left: 50%;
+    mix-blend-mode: multiply;
+}
+
+.titulo-coworking {
+    font-size: 14px;
+    position: relative;
+    top: -370px;
+    left: 47%;
+    color: #363636;
+    font-weight: 600;
+}
+
+.confete-logo {
+    max-width: 10%;
+    width: 4%;
+    position: relative;
+    top: -456px;
+    left: 60%;
+}
+
+.titulo-espacojoy {
+    font-size: 14px;
+    font-weight: 600;
+    color: #363636;
+    position: relative;
+    top: -444px;
+    left: 57%;
+}
+
+.chapeu-logo {
+    max-width: 10%;
+    width: 4%;
+    position: relative;
+    top: -526px;
+    left: 69%;
+    mix-blend-mode: multiply;
+}
+
+.titulo-gourmet {
+    font-size: 14px;
+    font-weight: 600;
+    color: #363636;
+    position: relative;
+    top: -524px;
+    left: 68%;
+}
+
+.maquina-logo {
+    max-width: 10%;
+    width: 4%;
+    position: relative;
+    top: -617px;
+    left: 79%;
+    mix-blend-mode: multiply;
+}
+
+.titulo-lavanderia {
+    font-weight: 600;
+    color: #363636;
+    font-size: 14px;
+    position: relative;
+    top: -610px;
+    left: 76%;
+}
+
+.pet-logo {
+    max-width: 10%;
+    width: 5%;
+    position: relative;
+    top: -560px;
+    left: 50%;
+    mix-blend-mode: multiply;
+}
+
+.titulo-petplace {
+    font-weight: 600;
+    font-size: 14px;
+    color: #363636;
+    position: relative;
+    top: -560px;
+    left: 49%;
+}
+
+.peso-logo {
+    max-width: 10%;
+    width: 5%;
+    position: relative;
+    top: -640px;
+    left: 59%;
+    mix-blend-mode: multiply;
+}
+
+.titulo-welness {
+    font-weight: 600;
+    font-size: 14px;
+    color: #363636;
+    position: relative;
+    top: -633px;
+    left: 59%;
+}
+
+.veding-logo {
+    max-width: 10%;
+    width: 4%;
+    position: relative;
+    top: -714px;
+    left: 69%;
+}
+
+.titulo-veding {
+    font-weight: 600;
+    font-size: 14px;
+    color: #363636;
+    position: relative;
+    top: -714px;
+    left: 68%;
+}
+
+.espaco-logo {
+    max-width: 10%;
+    width: 4%;
+    mix-blend-mode: multiply;
+    position: relative;
+    top: -800px;
+    left: 79%;
+}
+
+.titulo-contemplacao {
+    font-weight: 600;
+    font-size: 14px;
+    color: #363636;
+    float: right;
+    position: relative;
+    right: 16%;
+    top: -804px;
+    text-align: right;
+}
+
+.piscina-logo {
+    max-width: 10%;
+    width: 4%;
+    mix-blend-mode: multiply;
+    position: relative;
+    top: -700px;
+    left: 51%;
+}
+
+.titulo-piscina {
+    font-weight: 600;
+    font-size: 14px;
+    color: #363636;
+    position: relative;
+    top: -680px;
+    float: right;
+    right: 43%;
+}
+
+.fechadura-logo {
+    max-width: 10%;
+    width: 4%;
+    position: relative;
+    top: -759px;
+    mix-blend-mode: multiply;
+    left: 61%;
+}
+
+.titulo-fechadura {
+    font-weight: 600;
+    font-size: 14px;
+    color: #363636;
+    position: relative;
+    top: -722px;
+    left: 60%;
+}
+
+.titulo-tipoA {
+    color: #AED15D;
+    position: relative;
+    top: -620px;
+    left: 39%;
+    font-weight: normal;
+    font-family: "Nekst", sans-serif;
+}
+
+.titulo-tipoB {
+    color: #000000;
+    font-weight: normal;
+    font-family: "Nekst", sans-serif;
+    position: relative;
+    top: -641px;
+    left: 47%;
+}
+
+.titulo-tipoC {
+    color: #000000;
+    font-weight: normal;
+    font-family: "Nekst", sans-serif;
+    position: relative;
+    top: -664px;
+    left: 57%;
+}
+
+.titulo-apartamentoA {
+    color: #1D2A36;
+    font-weight: 600;
+    font-size: 20px;
+    position: relative;
+    font-family: "Nekst", sans-serif;
+    top: -620px;
+    left: 12%;
+}
+
+.span-total {
+    font-weight: 600;
+    font-size: 15px;
+    position: relative;
+    top: -589px;
+    left: 20%;
+    color: #1D2A36;
+    font-family: "Nekst 2", sans-serif;
+}
+
+.paragrafo-area {
+    font-size: 25px;
+    font-weight: 800;
+    color: #1D2A36;
+    font-family: "Nekst", sans-serif;
+    position: relative;
+    top: -586px;
+    left: 20%;
+}
+
+.construcao-logo {
+    max-width: 10%;
+    width: 7%;
+    position: relative;
+    top: -675px;
+    left: 12%;
+    mix-blend-mode: multiply;
+}
+
+.titulo-quartosala {
+    color: #1D2A36;
+    font-weight: 600;
+    font-family: "Nekst", sans-serif;
+    font-size: 15px;
+    position: relative;
+    top: -630px;
+    left: 20%;
+}
+
+.quarto-salalogo {
+    max-width: 10%;
+    width: 5%;
+    position: relative;
+    top: -680px;
+    left: 13%;
+}
+
+.titulo-varanda {
+    color: #1D2A36;
+    font-weight: 600;
+    font-family: "Nekst", sans-serif;
+    font-size: 15px;
+    position: relative;
+    top: -634px;
+    left: 20%;
+}
+
+.varanda-logo {
+    max-width: 10%;
+    width: 5%;
+    position: relative;
+    top: -680px;
+    left: 13%;
+}
+
+.span-largura {
+    font-size: 25px;
+    font-weight: 800;
+    font-family: "Nekst", sans-serif;
+    color: #1D2A36;
+    position: relative;
+    top: -736px;
+    left: 20%;
+}
+
+.meuurbane-background {
+    display: inline-block;
+    vertical-align: middle;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    height: auto;
+    max-width: 90%;
+    width: 80%;
+    position: relative;
+    left: 7%;
+    top: -692px;
+}
+
+.input-consultor {
+    background-color: #AED15D;
+    font-family: "Nekst", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    fill: #1D2A36;
+    color: #1D2A36;
+    border-radius: 3px 3px 3px 3px;
+    padding: 15px 15px 15px 15px;
+    cursor: pointer;
+    margin: 0 auto;
+    display: block;
+    max-width: 450px;
+    width: 449px;
+    border: none;
+    position: relative;
+    top: -620px;
+}
+
+.titulo-tour {
+    color: #1D2A36;
+    font-weight: 900;
+    font-family: "Nekst", sans-serif;
+    text-transform: uppercase;
+    font-size: 35px;
+    text-align: center;
+    position: relative;
+    top: -594px;
+}
+
+.paragrafo-tour {
+    font-weight: 400;
+    font-family: "Nekst 2", sans-serif;
+    color: #1D1D1D;
+    font-size: 16px;
+    line-height: 1.5rem;
+    text-align: center;
+    position: relative;
+    top: -587px;
+}
+
+.iframe2 {
+    position: relative;
+    top: -572px;
+}
+
+.titulo-praticidade {
+    color: #1D2A36;
+    font-weight: 800;
+    font-family: "Nekst", sans-serif;
+    text-transform: uppercase;
+    text-align: center;
+    position: relative;
+    top: -552px;
+}
+
+
+.slides {
+    transition: transform 330ms ease-in-out;
+    transition-property: transform;
+}
+
+.slides:hover {
+    transform: translate(100px, 0);
+}
+
+.pet-place {
+    max-width: 30%;
+    width: 29%;
+    margin: 0 auto;
+    display: block;
+    position: relative;
+    top: -527px;
+}
+
+.academia-img {
+    max-width: 30%;
+    width: 29%;
+    position: relative;
+    left: 69%;
+    top: -814px;
+}
+
+.sala-imagem {
+    max-width: 30%;
+    width: 29%;
+    position: relative;
+    top: -1104px;
+    left: 2%;
+}
+
+.sala-estar {
+    max-width: 30%;
+    width: 29%;
+    position: relative;
+    left: 103%;
+    top: -1394px;
+}
+
+.varanda-imagem {
+    max-width: 30%;
+    width: 29%;
+    position: relative;
+    right: 30%;
+    top: -1686px;
+}
+
+.input-consultor2 {
+    background-color: #AED15D;
+    font-family: "Nekst", sans-serif;
+    font-weight: 600;
+    fill: #1D2A36;
+    color: #1D2A36;
+    margin: 0 auto;
+    display: block;
+    border-radius: 3px 3px 3px 3px;
+    padding: 15px 15px 15px 15px;
+    cursor: pointer;
+    max-width: 450px;
+    width: 449px;
+    border: none;
+    position: relative;
+    top: -1620px;
+}
+
+.titulo-local {
+    color: #AED15D;
+    font-size: 22px;
+    font-family: "Nekst 2", sans-serif;
+    position: relative;
+    top: -1530px;
+    left: 8%;
+}
+
+.titulo-avenida {
+    color: #1D2A36;
+    font-weight: 400;
+    font-family: "Nekst 2", sans-serif;
+    font-size: 34px;
+    position: relative;
+    top: -1520px;
+    left: 8%;
+}
+
+.paragrafo-avenida {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.6rem;
+    color: #1D1D1D;
+    font-family: "Nekst 2", sans-serif;
+    position: relative;
+    top: -1506px;
+    left: 8%;
+}
+
+.obras-logo {
+    max-width: 20%;
+    width: 10%;
+    mix-blend-mode: multiply;
+    position: relative;
+    left: 48%;
+    top: -1990px;
+}
+
+.titulo-obras {
+    color: #1D2A36;
+    font-weight: 600;
+    font-family: "Nekst 2", sans-serif;
+    text-transform: uppercase;
+    font-size: 14px;
+    position: relative;
+    top: -2000px;
+    left: 49%;
+    line-height: 1.2rem;
+}
+
+.mobilidade-logo {
+    max-width: 10%;
+    width: 6%;
+    position: relative;
+    left: 65%;
+    top: -2140px;
+}
+
+.titulo-mobilidade {
+    color: #1D2A36;
+    font-weight: 600;
+    font-family: "Nekst 2", sans-serif;
+    text-transform: uppercase;
+    font-size: 14px;
+    line-height: 1.2rem;
+    position: relative;
+    left: 63%;
+    top: -2126px;
+}
+
+.escola-logo {
+    max-width: 10%;
+    width: 7%;
+    mix-blend-mode: multiply;
+    float: right;
+    position: relative;
+    top: -2290px;
+    right: 14%;
+}
+
+.titulo-educacao {
+    color: #1D2A36;
+    font-weight: 600;
+    font-family: "Nekst 2", sans-serif;
+    font-size: 14px;
+    line-height: 1.2rem;
+    float: right;
+    position: relative;
+    right: 7%;
+    top: -2186px;
+}
+
+.ciclo-faixalogo {
+    max-width: 10%;
+    width: 7%;
+    mix-blend-mode: multiply;
+    position: relative;
+    left: 49%;
+    top: -2100px;
+}
+
+.h3-ciclofaixas {
+    color: #1D2A36;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: "Nekst 2", sans-serif;
+    text-transform: uppercase;
+    text-align: center;
+    position: relative;
+    left: 2%;
+    top: -2088px;
+}
+
+.parques-orlaslogo {
+    max-width: 20%;
+    width: 13%;
+    mix-blend-mode: multiply;
+    float: right;
+    position: relative;
+    top: -2247px;
+    right: 25%;
+}
+
+.titulo-parques {
+    color: #1D2A36;
+    font-weight: 600;
+    font-family: "Nekst 2", sans-serif;
+    text-transform: uppercase;
+    font-size: 14px;
+    float: right;
+    position: relative;
+    right: 14%;
+    top: -2106px;
+}
+
+.titulo-empreendimento {
+    position: relative;
+    top: -1910px;
+    left: 26%;
+    font-weight: 800;
+    font-size: 21px;
+    color: #1D2A36;
+    font-family: "Nekst 2", sans-serif;
+}
+
+.imagem-1 {
+    max-width: 30%;
+    width: 26%;
+    position: relative;
+    top: -1897px;
+    left: 12%;
+}
+
+.imagem-2 {
+    max-width: 30%;
+    width: 26%;
+    float: right;
+    position: relative;
+    top: -2127px;
+    right: 35%;
+}
+
+.imagem-3 {
+    max-width: 30%;
+    width: 26%;
+    float: right;
+    position: relative;
+    left: 18%;
+    top: -2127px;
+}
+
+.imagem-4 {
+    max-width: 30%;
+    width: 26%;
+    position: relative;
+    top: -1890px;
+    left: 12%;
+}
+
+.imagem-5 {
+    max-width: 30%;
+    width: 26%;
+    position: relative;
+    left: 39%;
+    top: -2119px;
+}
+
+.imagem-6 {
+    max-width: 30%;
+    width: 26%;
+    position: relative;
+    left: 66%;
+    top: -2349px;
+}
+
+.imagem-7 {
+    max-width: 30%;
+    width: 26%;
+    position: relative;
+    top: -2340px;
+    left: 12%;
+}
+
+.imagem-8 {
+    max-width: 30%;
+    width: 26%;
+    position: relative;
+    left: 39%;
+    top: -2570px;
+}
+
+.imagem-9 {
+    max-width: 30%;
+    width: 26%;
+    position: relative;
+    left: 66%;
+    top: -2801px;
+}
+
+.input-consultor3 {
+    background-color: #AED15D;
+    font-family: "Nekst", sans-serif;
+    font-weight: 600;
+    fill: #1D2A36;
+    color: #1D2A36;
+    cursor: pointer;
+    padding: 15px 15px 15px 15px;
+    border-radius: 3px 3px 3px 3px;
+    max-width: 450px;
+    width: 449px;
+    border: none;
+    position: relative;
+    right: 15%;
+    top: -2782px;
+}
+
+.container-urbane {
+    background-color: #848935;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: -2746px;
+    height: 45vh;
+}
+
+.titulo-urbane2 {
+    font-weight: 400;
+    font-size: 30px;
+    font-family: "Nekst 2", sans-serif;
+    color: #ffffff;
+    position: relative;
+    top: 54px;
+    left: 8%;
+}
+
+.paragrafo-equipe {
+    font-weight: 300;
+    font-size: 17px;
+    color: #ffffff;
+    font-family: "Nekst 2", sans-serif;
+    position: relative;
+    float: left;
+    left: 8%;
+    top: 76px;
+    line-height: 1.6rem;
+}
+
+.label-nome {
+    font-size: 15px;
+    font-weight: 300;
+    font-family: "Nekst 2", sans-serif;
+    color: #ffffff;
+    text-align: center;
+    position: relative;
+    right: 16%;
+    top: -57px;
+}
+
+.input-insercaonome {
+    font-weight: 400;
+    font-family: "Nekst 2", sans-serif;
+    font-size: 12px;
+    padding: .5rem 1rem;
+    min-height: 40px;
+    line-height: 1.4;
+    border-radius: 3px;
+    border: none;
+    position: relative;
+    left: 34%;
+    top: -53px;
+}
+
+.labelemail {
+    font-size: 15px;
+    font-weight: 300;
+    font-family: "Nekst 2", sans-serif;
+    color: #ffffff;
+    position: relative;
+    top: -118px;
+    left: 48%;
+}
+
+.inputemail {
+    font-weight: 400;
+    font-size: 12px;
+    font-family: "Nekst 2", sans-serif;
+    padding: .5rem 1rem;
+    border-radius: 3px;
+    min-height: 40px;
+    line-height: 1.4;
+    border: none;
+    position: relative;
+    left: 48%;
+    top: -110px;
+    max-width: 250px;
+    width: 234px;
+}
+
+.labeltelefone {
+    font-size: 15px;
+    font-weight: 300;
+    font-family: "Nekst 2", sans-serif;
+    color: #ffffff;
+    position: relative;
+    left: 66%;
+    top: -174px;
+}
+
+.inputtel {
+    font-weight: 400;
+    font-size: 12px;
+    font-family: "Nekst 2", sans-serif;
+    padding: .5rem 1rem;
+    min-height: 40px;
+    max-width: 250px;
+    width: 234px;
+    line-height: 1.4;
+    float: right;
+    position: relative;
+    top: -167px;
+    right: 17%;
+}
+
+.input-assinatura {
+    background-color: #B4CE13;
+    color: #2D4717;
+    font-weight: 700;
+    font-size: 15px;
+    font-family: "Nekst 2", sans-serif;
+    cursor: pointer;
+    padding: 12px 24px;
+    border-radius: 3px;
+    border: none;
+    float: right;
+    position: relative;
+    right: 5%;
+    top: -208px;
+    max-width: 160px;
+    width: 150px;
+}
+
+.logo-urbane {
+    max-width: 20%;
+    width: 16%;
+    mix-blend-mode: multiply;
+    position: relative;
+    left: 9%;
+    top: 14px;
+}
+
+.container-urbane2 {
+    background-color: #1D2A36;
+    gap: 20px 20px;
+    justify-content: space-between;
+    position: relative;
+    top: -2746px;
+    height: 74vh;
+}
+
+.titulolinks {
+    font-weight: 400;
+    font-size: 30px;
+    font-family: "Rubik", sans-serif;
+    color: #ffffff;
+    position: relative;
+    left: 38%;
+    top: -94px;
+}
+
+.titulo-comunica {
+    font-weight: 400;
+    font-size: 30px;
+    font-family: "Rubik", sans-serif;
+    color: #ffffff;
+    position: relative;
+    left: 64%;
+    top: -155px;
+}
+
+.h3vendas {
+    color: #ffffff;
+    font-size: 17px;
+    font-family: "Rubik", sans-serif;
+    font-weight: 300;
+    position: relative;
+    left: 64%;
+    top: -129px;
+}
+
+.span-numero {
+    font-size: 15px;
+    color: #ffffff;
+    font-weight: 300;
+    font-family: "Rubik", sans-serif;
+    position: relative;
+    left: 65%;
+    top: -106px;
+}
+
+.h3-atendcliente {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 300;
+    font-family: "Rubik", sans-serif;
+    position: relative;
+    left: 64%;
+    top: -84px;
+}
+
+.span-numero2 {
+    font-size: 15px;
+    font-weight: 300;
+    font-family: "Rubik", sans-serif;
+    color: #ffffff;
+    position: relative;
+    left: 65%;
+    top: -63px;
+}
+
+.span-clienteurbane {
+    font-weight: 300;
+    font-size: 15px;
+    font-family: "Rubik", sans-serif;
+    color: #ffffff;
+    position: relative;
+    left: 784px;
+    top: -26px;
+}
+
+.h3-trabalheconosco {
+    font-size: 17px;
+    font-weight: 300;
+    font-family: "Rubik", sans-serif;
+    color: #ffffff;
+    position: relative;
+    left: 64%;
+}
+
+.span-rhurbane {
+    font-weight: 300;
+    font-size: 15px;
+    font-family: "Rubik", sans-serif;
+    color: #ffffff;
+    position: relative;
+    left: 67%;
+    top: 20px;
+}
+
+.spaninicio {
+    position: relative;
+    top: -253px;
+    right: 155px;
+}
+
+.spanurbane {
+    position: relative;
+    top: -218px;
+    right: 212px;
+}
+
+.spanempreendimentos {
+    position: relative;
+    top: -182px;
+    right: 292px;
+}
+
+.spanprivacidade {
+    position: relative;
+    top: -145px;
+    right: 434px;
+}
+
+.spanqualidade {
+    position: relative;
+    right: 612px;
+    top: -106px;
+}
+
+.whatsapp-logo {
+    max-width: 10%;
+    width: 2%;
+    position: relative;
+    left: 63%;
+    top: -205px;
+    mix-blend-mode: multiply;
+}
+
+.zapplogo2 {
+    max-width: 10%;
+    width: 2%;
+    position: relative;
+    left: 63%;
+    top: -156px;
+    mix-blend-mode: multiply;
+}
+
+.emailfechado {
+    max-width: 10%;
+    width: 2%;
+    position: relative;
+    left: 63%;
+    top: -150px;
+}
+
+.emailfechado2 {
+    max-width: 10%;
+    width: 2%;
+    position: relative;
+    left: 63%;
+    top: -94px;
+    mix-blend-mode: multiply;
+}
+
+.input-insta {
+    fill: #B4CE13;
+    background-color: rgb(180, 206, 19);
+    max-width: 40px;
+    width: 32px;
+    height: 5vh;
+    border-radius: 6px;
+    border: none;
+    position: relative;
+    cursor: pointer;
+    top: -412px;
+    right: 390px;
+}
+
+.instagramlogo {
+    max-width: 10%;
+    width: 2%;
+    position: relative;
+    top: -426px;
+    left: 11%;
+    mix-blend-mode: multiply;
+}
+
+.input-youtube {
+    fill: #B4CE13;
+    background-color: rgb(180, 206, 19);
+    border-radius: 6px;
+    height: 5vh;
+    max-width: 40px;
+    width: 32px;
+    position: relative;
+    top: -475px;
+    cursor: pointer;
+    right: 349px;
+    border: none;
+}
+
+.youtubelogo {
+    max-width: 10%;
+    width: 2%;
+    position: relative;
+    top: -489px;
+    left: 188px;
+    mix-blend-mode: multiply;
+}
+
+.inputlinkedin {
+    fill: #B4CE13;
+    background-color: rgb(180, 206, 19);
+    border-radius: 6px;
+    height: 5vh;
+    max-width: 40px;
+    width: 32px;
+    cursor: pointer;
+    position: relative;
+    top: -537px;
+    right: 307px;
+    border: none;
+}
+
+.linkedinlogo {
+    max-width: 10%;
+    width: 2%;
+    position: relative;
+    top: -550px;
+    left: 230px;
+    mix-blend-mode: multiply;
+}
+
+.container-ultimo {
+    background-color: #848935;
+    margin-top: -2746px;
+    height: 20vh;
+}
+
+.h3-centralvendas {
+    font-weight: 400;
+    font-size: 17px;
+    color: #ffffff;
+    font-family: "Nekst 2", sans-serif;
+    position: relative;
+    top: 40px;
+    left: 7%;
+}
+
+.p-aracaju {
+    font-size: 25px;
+    font-weight: 600;
+    font-family: "Nekst 2", sans-serif;
+    color: #ffffff;
+    position: relative;
+    top: 42px;
+    left: 7%;
+}
+
+.h3-centralvendas2 {
+    font-weight: 400;
+    font-size: 17px;
+    font-family: "Nekst 2", sans-serif;
+    color: #ffffff;
+    position: relative;
+    left: 26%;
+    top: -7px;
+}
+
+.p-barracoqueiros {
+    font-weight: 600;
+    font-size: 25px;
+    font-family: "Nekst 2", sans-serif;
+    color: #ffffff;
+    position: relative;
+    left: 26%;
+    top: -6px;
+}
+
+.h3-solicitacao {
+    font-weight: 400;
+    font-family: "Nekst 2", sans-serif;
+    font-size: 17px;
+    color: #ffffff;
+    position: relative;
+    left: 52%;
+    top: -57px;
+}
+
+.p-contato {
+    font-weight: 600;
+    font-size: 25px;
+    font-family: "Nekst 2", sans-serif;
+    color: #ffffff;
+    position: relative;
+    top: -55px;
+    left: 52%;
+}
+
+.h3-ligacao {
+    font-weight: 400;
+    font-family: "Nekst 2", sans-serif;
+    font-size: 17px;
+    position: relative;
+    left: 65%;
+    top: -105px;
+    color: #ffffff;
+}
+
+.p-numero {
+    font-size: 25px;
+    font-family: "Nekst 2", sans-serif;
+    font-weight: 600;
+    position: relative;
+    left: 65%;
+    top: -104px;
+    color: #ffffff;
+}
+
+.h3-chamada {
+    font-weight: 400;
+    font-family: "Nekst 2", sans-serif;
+    font-size: 17px;
+    position: relative;
+    left: 85%;
+    top: -153px;
+    color: #ffffff;
+}
+
+.paragrafo-whatsapp {
+    font-weight: 600;
+    font-family: "Nekst 2", sans-serif;
+    font-size: 25px;
+    position: relative;
+    left: 85%;
+    top: -152px;
+    color: #ffffff;
+}
+
+.localizacao-logo2 {
+    max-width: 10%;
+    width: 4%;
+    position: relative;
+    top: -208px;
+    left: 2%;
+    mix-blend-mode: multiply;
+}
+
+.localizacao-logo3 {
+    max-width: 10%;
+    width: 4%;
+    position: relative;
+    left: 21%;
+    top: -268px;
+    mix-blend-mode: multiply;
+}
+
+.email-fechadologomarca {
+    max-width: 10%;
+    width: 6%;
+    position: relative;
+    left: 46%;
+    top: -326px;
+    mix-blend-mode: multiply;
+}
+
+.telefone-logomarca {
+    max-width: 10%;
+    width: 3%;
+    position: relative;
+    left: 61%;
+    top: -370px;
+    mix-blend-mode: multiply;
+}
+
+.whatsapplogo05 {
+    max-width: 10%;
+    width: 6%;
+    position: relative;
+    left: 79%;
+    top: -417px;
+}
+
+.span-urbane {
+    position: relative;
+    left: 28%;
+    font-weight: 300;
+    font-family: "Nekst 2", sans-serif;
+    color:#363636;
+    line-height: 7.0;
+}
+
+.urbane-footer {
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+}
